@@ -41,9 +41,10 @@ const ProjectDetails = () => {
                         </a>
                     </div>
                     <p className='project-description'>{project.description}</p>
-                    <p className='Languages'>Basic Languages : <span>{project.languages}</span></p>
-                    <p className='Framework'>Framework : <span>{project.frameWorke}</span></p>
-                    <p className='Libraries'>Libraries : <span>{project.libraries}</span></p>
+                    {/* <p className='Languages'>Basic Languages : <span>{project.languages}</span></p> */}
+                    {/* <p className='Framework'>Framework : <span>{project.frameWorke}</span></p> */}
+                    {/* <p className='Libraries'>Libraries : <span>{project.libraries}</span></p> */}
+                    <p className='Libraries'>Technologies : <span>{project.technologies}</span></p>
                     <a className='github-rebo' href={project.github_rebo} target='_blank'>Github Repo</a>
                 </div>
             </div>
@@ -105,7 +106,8 @@ const ProjectDetails = () => {
                                     <div className="project-info">
                                         <h2 className='project-title'>{project.title}</h2>
                                         <div className="languages-and-details-btn">
-                                            <p className='languages-and-libraries'>{project.languages}{` , ${project.libraries}`}{` , ${project.frameWorke}`}</p>
+                                            {/* <p className='languages-and-libraries'>{project.languages}{` , ${project.libraries}`}{` , ${project.frameWorke}`}</p> */}
+                                            <p className='languages-and-libraries'>{project.technologies}</p>
                                             <Link className='details-icon' to={`/project-details/${index}`}><img src="/personal-portfolio/icons/project-details-icon.png" alt="" onClick={() => window.scrollTo(0,0)}/></Link>
                                         </div>
                                     </div>

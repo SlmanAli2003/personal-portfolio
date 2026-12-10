@@ -31,7 +31,8 @@ const projects = ({ mode, projects }) => {
                                 <div className="project-info">
                                     <h2 className='project-title'>{project.title}</h2>
                                     <div className="languages-and-details-btn">
-                                        <p className='languages-and-libraries'>{project.languages}{` , ${project.libraries}`}{` , ${project.frameWorke}`}</p>
+                                        {/* <p className='languages-and-libraries'>{project.languages}{` , ${project.libraries}`}{` , ${project.frameWorke}`}</p> */}
+                                        <p className='languages-and-libraries'>{project.technologies}</p>
                                         <Link className='details-icon' to={`/project-details/${index}`} onClick={() => window.scrollTo(0,0)}>
                                             <img src="/personal-portfolio/icons/project-details-icon.png" alt="" />
                                         </Link>
